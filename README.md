@@ -1,6 +1,8 @@
 # Lumen Annotations
 
-[![Latest Stable Version](https://poser.pugx.org/deva7mad/lumen-annotations/v/stable)](https://packagist.org/packages/deva7mad/lumen-annotations) [![Total Downloads](https://poser.pugx.org/deva7mad/lumen-annotations/downloads)](https://packagist.org/packages/deva7mad/lumen-annotations) [![Latest Unstable Version](https://poser.pugx.org/deva7mad/lumen-annotations/v/unstable)](https://packagist.org/packages/deva7mad/lumen-annotations) [![License](https://poser.pugx.org/deva7mad/lumen-annotations/license)](https://packagist.org/packages/deva7mad/lumen-annotations)
+[![Latest Version](https://img.shields.io/packagist/v/deva7mad/lumen-annotations?label=version)](https://packagist.org/packages/deva7mad/lumen-annotations)
+[![Installs](https://img.shields.io/packagist/dt/deva7mad/lumen-annotations?label=installs)](https://packagist.org/packages/deva7mad/lumen-annotations/stats)
+[![License](https://img.shields.io/packagist/l/deva7mad/lumen-annotations)](LICENSE)
 
 This package enables annotations in Laravel Lumen to define routes and event bindings.
 
