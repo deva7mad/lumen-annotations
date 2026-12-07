@@ -1,5 +1,9 @@
 # Lumen Annotations
 
+> [!WARNING]
+> **This package is abandoned and no longer maintained.** It only supports Lumen 5.5, and both Lumen and `doctrine/annotations` are now abandoned.
+> For Laravel, use [`spatie/laravel-route-attributes`](https://github.com/spatie/laravel-route-attributes), which defines routes with PHP 8 attributes.
+
 [![Latest Version](https://img.shields.io/packagist/v/deva7mad/lumen-annotations?label=version)](https://packagist.org/packages/deva7mad/lumen-annotations)
 [![Installs](https://img.shields.io/packagist/dt/deva7mad/lumen-annotations?label=installs)](https://packagist.org/packages/deva7mad/lumen-annotations/stats)
 [![License](https://img.shields.io/packagist/l/deva7mad/lumen-annotations)](LICENSE)
